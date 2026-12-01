@@ -1,5 +1,6 @@
 # New job postings
 
-Last run: 2026-11-30T14:52:27.324299+00:00
+Last run: 2026-12-01T05:28:28.835902+00:00
 
-No new matching postings this run.
+- **Airbnb** — Senior Program Operations Manager
+  https://careers.airbnb.com/positions/8412834?gh_jid=8412834

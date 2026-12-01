@@ -5179,6 +5179,34 @@
     "8364864": {
       "title": "Legal Entity Controller",
       "first_seen": "2026-11-30T14:52:27.282580+00:00"
+    },
+    "8430938": {
+      "title": "Analytics Engineer",
+      "first_seen": "2026-12-01T05:28:28.708431+00:00"
+    },
+    "8404140": {
+      "title": "Customer Success Advisor",
+      "first_seen": "2026-12-01T05:28:28.708460+00:00"
+    },
+    "8429801": {
+      "title": "Integration Reliability Engineer, Payment Intelligence",
+      "first_seen": "2026-12-01T05:28:28.708497+00:00"
+    },
+    "8415849": {
+      "title": "Partner Development Manager, Global Networks",
+      "first_seen": "2026-12-01T05:28:28.708513+00:00"
+    },
+    "8386606": {
+      "title": "Payment Advisory Partnerships Lead, Americas",
+      "first_seen": "2026-12-01T05:28:28.708518+00:00"
+    },
+    "8329721": {
+      "title": "Payments Fraud Investigator",
+      "first_seen": "2026-12-01T05:28:28.708521+00:00"
+    },
+    "7600792": {
+      "title": "Software Engineer, Experimental Projects",
+      "first_seen": "2026-12-01T05:28:28.708558+00:00"
     }
   },
   "airbnb": {
@@ -6973,6 +7001,10 @@
     "8417974": {
       "title": "Support Specialist, Premium (Italian)",
       "first_seen": "2026-11-26T23:27:43.542976+00:00"
+    },
+    "8412834": {
+      "title": "Senior Program Operations Manager",
+      "first_seen": "2026-12-01T05:28:28.829681+00:00"
     }
   }
 }
