@@ -1,5 +1,8 @@
 # New job postings
 
-Last run: 2026-12-07T10:55:55.560461+00:00
+Last run: 2026-12-08T00:19:13.848059+00:00
 
-No new matching postings this run.
+- **Stripe** — Recruiting Business Operations Analyst
+  https://stripe.com/jobs/search?gh_jid=8404120
+- **Stripe** — Security GRC Analyst, BBSA
+  https://stripe.com/jobs/search?gh_jid=8443028
