@@ -1,5 +1,6 @@
 # New job postings
 
-Last run: 2026-12-09T09:24:34.220527+00:00
+Last run: 2026-12-10T00:33:20.968241+00:00
 
-No new matching postings this run.
+- **Stripe** — Staff Data Scientist, MaaS Risk
+  https://stripe.com/jobs/search?gh_jid=8443759
