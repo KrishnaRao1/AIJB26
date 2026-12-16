@@ -5607,6 +5607,22 @@
     "8384777": {
       "title": "Technical Account Manager",
       "first_seen": "2026-12-16T04:04:32.992523+00:00"
+    },
+    "8387814": {
+      "title": "Deal Strategist",
+      "first_seen": "2026-12-16T15:46:32.086032+00:00"
+    },
+    "8438352": {
+      "title": "People Operations Specialist, Offboarding",
+      "first_seen": "2026-12-16T15:46:32.086106+00:00"
+    },
+    "8476316": {
+      "title": "Sales Manager, Tax",
+      "first_seen": "2026-12-16T15:46:32.086140+00:00"
+    },
+    "8468513": {
+      "title": "Software Engineer, ProServ Operations",
+      "first_seen": "2026-12-16T15:46:32.086153+00:00"
     }
   },
   "airbnb": {
@@ -7585,6 +7601,10 @@
     "8485832": {
       "title": "Market Manager",
       "first_seen": "2026-12-16T04:04:33.113223+00:00"
+    },
+    "8491842": {
+      "title": "Support Specialist, Safety",
+      "first_seen": "2026-12-16T15:46:32.158398+00:00"
     }
   }
 }
