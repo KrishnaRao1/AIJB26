@@ -1,5 +1,6 @@
 # New job postings
 
-Last run: 2026-12-18T00:09:34.330845+00:00
+Last run: 2026-12-18T06:10:44.504236+00:00
 
-No new matching postings this run.
+- **Airbnb** — Business Operations and Growth Lead
+  https://careers.airbnb.com/positions/8498326?gh_jid=8498326
