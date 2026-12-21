@@ -1,8 +1,8 @@
 # New job postings
 
-Last run: 2026-12-21T16:34:18.041834+00:00
+Last run: 2026-12-21T23:25:44.423219+00:00
 
-- **Stripe** — Backend Engineer, Datalake
-  https://stripe.com/jobs/search?gh_jid=8318745
-- **Stripe** — Operations Program Manager (Collections) 
-  https://stripe.com/jobs/search?gh_jid=8499999
+- **Stripe** — HR Operations Specialist (Centralized Operations)
+  https://stripe.com/jobs/search?gh_jid=8474043
+- **Airbnb** — Data Science Intern, Guest & Host (PhD)
+  https://careers.airbnb.com/positions/8506861?gh_jid=8506861
