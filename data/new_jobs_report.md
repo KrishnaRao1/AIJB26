@@ -1,5 +1,6 @@
 # New job postings
 
-Last run: 2026-12-23T14:45:01.677250+00:00
+Last run: 2026-12-23T20:25:49.770061+00:00
 
-No new matching postings this run.
+- **Stripe** — Marketing Operations, Events Program Manager
+  https://stripe.com/jobs/search?gh_jid=8501492
