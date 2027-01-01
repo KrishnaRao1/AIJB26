@@ -1,5 +1,5 @@
 # New job postings
 
-Last run: 2026-12-31T21:43:30.291580+00:00
+Last run: 2027-01-01T02:23:03.993542+00:00
 
 No new matching postings this run.
